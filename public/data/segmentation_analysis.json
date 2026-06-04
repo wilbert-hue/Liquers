@@ -1,28 +1,61 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Product Type": {
+      "Cream Liqueurs": {},
+      "Fruit Liqueurs": {},
+      "Herbal / Botanical Liqueurs": {},
+      "Nut-Based Liqueurs": {},
+      "Coffee Liqueurs": {},
+      "Chocolate / Cocoa Liqueurs": {},
+      "Anise Liqueurs": {},
+      "Bitters / Aperitif Liqueurs": {},
+      "Other Specialty Liqueurs": {}
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Base Spirit": {
+      "Whiskey-Based Liqueurs": {},
+      "Rum-Based Liqueurs": {},
+      "Brandy / Cognac-Based Liqueurs": {},
+      "Vodka-Based Liqueurs": {},
+      "Gin-Based Liqueurs": {},
+      "Tequila / Agave Spirit-Based Liqueurs": {},
+      "Neutral Spirit-Based Liqueurs": {},
+      "Other Spirit-Based Liqueurs": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
+    "By Alcohol Content": {
+      "Low Alcohol Liqueurs": {},
+      "Medium Alcohol Liqueurs": {},
+      "High Alcohol Liqueurs": {}
     },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Origin": {
+      "Domestic Liqueurs": {},
+      "Imported Liqueurs": {}
+    },
+    "By Price Range": {
+      "Economy": {},
+      "Mid-Range": {},
+      "Premium": {},
+      "Super-Premium": {},
+      "Ultra-Premium / Luxury": {}
+    },
+    "By Application": {
+      "Direct Consumption": {},
+      "Cocktail and Mixology Use": {},
+      "Gifting": {},
+      "Seasonal / Festive Consumption": {}
+    },
+    "By Distribution Channel": {
+      "On-Trade": {
+        "Bars": {},
+        "Pubs": {},
+        "Restaurants": {},
+        "Others": {}
+      },
+      "Off-Trade": {
+        "Supermarkets and Hypermarkets": {},
+        "Liquor Stores / Specialty Stores": {},
+        "Convenience Stores": {},
+        "Others": {}
+      }
     },
     "By Region": {
       "North America": {
